@@ -3,7 +3,7 @@
 **Measure your RAG instead of guessing.** Change the chunk size, the search strategy or the
 model, run the same questions again, and see what really got better.
 
-[![Watch the demo video of Ragscope, 1 min 21 s, with sound](docs/images/demo.png)](docs/ragscope-demo.mp4)
+[![Watch the demo video of Ragscope, 1 min 21 s, with sound](docs/images/demo.png)](https://samihael.netlify.app/projects/ragscope-demo.mp4)
 
 ## Why
 
