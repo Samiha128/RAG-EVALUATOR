@@ -213,6 +213,4 @@ The Postgres tests are skipped unless the `DATABASE_URL` environment variable is
 - An LLM judge makes mistakes. Read the reasons, and keep the same judge when you compare runs.
 - Ten questions show big differences, not small ones.
 
-## Credits
 
-Inspired by [RAG-evaluator](https://github.com/fabrizioamort/RAG-evaluator) by fabrizioamort.
