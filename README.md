@@ -3,7 +3,7 @@
 **Measure your RAG instead of guessing.** Change the chunk size, the search strategy or the
 model, run the same questions again, and see what really got better.
 
-![Two runs compared side by side: average scores, then the questions where they differ](docs/images/compare.png)
+[![Watch the demo video of Ragscope, 1 min 21 s, with sound](docs/images/demo.png)](docs/ragscope-demo.mp4)
 
 ## Why
 
@@ -72,6 +72,10 @@ each model. A run of the 10 example questions uses about 30 of them for the judg
 search found. The passage needed to answer is highlighted.
 
 ![A question with its answer on the left and the retrieved chunks on the right](docs/images/question.png)
+
+**4. Compare two runs.** See the average scores side by side, then the questions where they differ.
+
+![Two runs compared side by side: average scores, then the questions where they differ](docs/images/compare.png)
 
 ## How it works
 
