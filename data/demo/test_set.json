@@ -1,0 +1,95 @@
+{
+  "name": "company_assistant_demo",
+  "test_cases": [
+    {
+      "id": "q01",
+      "category": "direct",
+      "question": "How many days of paid leave does a permanent employee get per year?",
+      "expected_answer": "22 working days per year.",
+      "ground_truth_context": [
+        "Every permanent employee gets 22 working days of paid leave per year."
+      ]
+    },
+    {
+      "id": "q02",
+      "category": "direct",
+      "question": "What is the expense limit for a hotel night?",
+      "expected_answer": "900 dirhams per night.",
+      "ground_truth_context": [
+        "The limit is 150 dirhams per meal and 900 dirhams per hotel night."
+      ]
+    },
+    {
+      "id": "q03",
+      "category": "exact_term",
+      "question": "What should I do when I see error VPN-809?",
+      "expected_answer": "The certificate of the computer has expired: open a ticket with the IT support team, which renews it within 4 working hours.",
+      "ground_truth_context": [
+        "Error code VPN-809 means that the certificate of the computer has expired. The user must open a ticket with the IT support team, which renews the certificate within 4 working hours."
+      ]
+    },
+    {
+      "id": "q04",
+      "category": "exact_term",
+      "question": "How many users does the Pro plan include?",
+      "expected_answer": "25 users.",
+      "ground_truth_context": [
+        "The Pro plan includes 25 users, with email and phone support."
+      ]
+    },
+    {
+      "id": "q05",
+      "category": "paraphrase",
+      "question": "Someone took my notebook computer on the train. What now?",
+      "expected_answer": "Inform the security team within one hour, at any time of day or night. They then erase the data on the device remotely.",
+      "ground_truth_context": [
+        "If a work laptop or phone is lost or stolen, the employee must inform the security team within one hour, at any time of day or night. The team then erases the data on the device remotely."
+      ]
+    },
+    {
+      "id": "q06",
+      "category": "paraphrase",
+      "question": "Do I lose my holidays if I have not taken all of them by December?",
+      "expected_answer": "Not immediately: up to 5 days can be carried over until 31 March of the following year. After that date, they are lost.",
+      "ground_truth_context": [
+        "Unused days can be carried over until 31 March of the following year, up to a maximum of 5 days. After that date, they are lost."
+      ]
+    },
+    {
+      "id": "q07",
+      "category": "reasoning",
+      "question": "A customer wants a 3,500 dirham refund 12 days after buying. Can the agent approve it alone?",
+      "expected_answer": "No. The request is within the 30-day period, but the amount is above 2,000 dirhams, so the support manager must approve it.",
+      "ground_truth_context": [
+        "A customer can ask for a refund of their subscription within 30 days of the purchase.",
+        "An agent can approve a refund of up to 2,000 dirhams alone. Above this amount, the support manager must approve it."
+      ]
+    },
+    {
+      "id": "q08",
+      "category": "reasoning",
+      "question": "I want to take 15 working days off in a row in August. How early must I submit my request?",
+      "expected_answer": "At least 45 days before the first day off, because the absence is longer than 10 days in a row.",
+      "ground_truth_context": [
+        "For an absence of more than 10 days in a row, the notice period is 45 days."
+      ]
+    },
+    {
+      "id": "q09",
+      "category": "multi_document",
+      "question": "Can I work remotely from Spain, and how must I connect to the internal tools?",
+      "expected_answer": "Working remotely from another country is forbidden without written approval from both the HR director and the security team. With that approval, the connection to internal tools must go through the VPN.",
+      "ground_truth_context": [
+        "Working remotely from another country is forbidden without written approval from both the HR director and the security team.",
+        "Outside the office, every connection to internal tools must go through the VPN."
+      ]
+    },
+    {
+      "id": "q10",
+      "category": "unanswerable",
+      "question": "How much is the end-of-year bonus?",
+      "expected_answer": "The documents do not give this information.",
+      "ground_truth_context": []
+    }
+  ]
+}

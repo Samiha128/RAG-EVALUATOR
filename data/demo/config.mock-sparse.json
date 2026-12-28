@@ -1,0 +1,7 @@
+{
+  "name": "demo-mock-sparse",
+  "chunking": { "size": 500, "overlap": 50 },
+  "retrieval": { "mode": "sparse", "top_k": 4 },
+  "generation": { "provider": "mock", "model": "mock" },
+  "judge": { "provider": "mock", "model": "mock" }
+}

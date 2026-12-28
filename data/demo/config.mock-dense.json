@@ -1,0 +1,8 @@
+{
+  "name": "demo-mock-dense",
+  "chunking": { "size": 500, "overlap": 50 },
+  "embedding": { "provider": "mock", "model": "mock" },
+  "retrieval": { "mode": "dense", "top_k": 4 },
+  "generation": { "provider": "mock", "model": "mock" },
+  "judge": { "provider": "mock", "model": "mock" }
+}

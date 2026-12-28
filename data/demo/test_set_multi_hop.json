@@ -1,0 +1,65 @@
+{
+  "name": "company_assistant_multi_hop",
+  "test_cases": [
+    {
+      "id": "m01",
+      "category": "two_documents",
+      "question": "Do I need two-factor authentication to ask for a day off?",
+      "expected_answer": "Yes. Leave requests are submitted in the HR portal, and two-factor authentication is mandatory for the HR portal.",
+      "ground_truth_context": [
+        "Leave requests must be submitted in the HR portal at least 15 days before the first day off.",
+        "Two-factor authentication is mandatory for email, the VPN and the HR portal."
+      ]
+    },
+    {
+      "id": "m02",
+      "category": "two_documents",
+      "question": "I will work from Spain for a week. Whose approval do I need, and how must I connect to the internal tools?",
+      "expected_answer": "Written approval from both the HR director and the security team. Every connection to internal tools must go through the VPN.",
+      "ground_truth_context": [
+        "Working remotely from another country is forbidden without written approval from both the HR director and the security team.",
+        "Outside the office, every connection to internal tools must go through the VPN."
+      ]
+    },
+    {
+      "id": "m03",
+      "category": "two_documents",
+      "question": "The team that I must inform when my phone is stolen: must it also approve remote work from another country?",
+      "expected_answer": "Yes. A stolen phone is reported to the security team, and its written approval is needed to work remotely from another country, together with the HR director's.",
+      "ground_truth_context": [
+        "If a work laptop or phone is lost or stolen, the employee must inform the security team within one hour, at any time of day or night.",
+        "Working remotely from another country is forbidden without written approval from both the HR director and the security team."
+      ]
+    },
+    {
+      "id": "m04",
+      "category": "two_documents",
+      "question": "I locked my account with wrong passwords on the last day to submit a normal leave request. How long am I blocked, and how many days before the leave is that day?",
+      "expected_answer": "The account is locked for 30 minutes. Leave requests must be submitted at least 15 days before the first day off.",
+      "ground_truth_context": [
+        "After 5 failed login attempts, the account is locked for 30 minutes.",
+        "Leave requests must be submitted in the HR portal at least 15 days before the first day off."
+      ]
+    },
+    {
+      "id": "m05",
+      "category": "two_passages",
+      "question": "I am on public Wi-Fi and I get error VPN-809. Can I keep working on this Wi-Fi, and how long will the repair take?",
+      "expected_answer": "No: public Wi-Fi is allowed only when the VPN is active. After a ticket, the IT support team renews the certificate within 4 working hours.",
+      "ground_truth_context": [
+        "Public Wi-Fi is allowed only when the VPN is active.",
+        "The user must open a ticket with the IT support team, which renews the certificate within 4 working hours."
+      ]
+    },
+    {
+      "id": "m06",
+      "category": "two_passages",
+      "question": "A customer's service has been completely down for 5 hours. How fast should the first response have been, and who should know about it by now?",
+      "expected_answer": "The first response should have come within 1 hour. The technical lead (after 2 hours) and the operations director (after 4 hours) should know.",
+      "ground_truth_context": [
+        "A critical ticket (the service is completely down) gets a first response within 1 hour.",
+        "If a critical ticket is not solved after 2 hours, the agent escalates it to the technical lead. After 4 hours, the operations director is informed."
+      ]
+    }
+  ]
+}

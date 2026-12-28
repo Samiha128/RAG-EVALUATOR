@@ -1,0 +1,9 @@
+{
+  "name": "demo-graph-free",
+  "chunking": { "size": 500, "overlap": 50 },
+  "embedding": { "base_url": "https://api.jina.ai/v1", "model": "jina-embeddings-v5-text-small", "requests_per_minute": 60 },
+  "extraction": { "base_url": "https://api.groq.com/openai/v1", "model": "openai/gpt-oss-20b", "requests_per_minute": 8, "reasoning_effort": "low" },
+  "retrieval": { "mode": "graph", "top_k": 4, "entry_k": 2, "hops": 1 },
+  "generation": { "base_url": "https://api.groq.com/openai/v1", "model": "openai/gpt-oss-20b", "requests_per_minute": 8 },
+  "judge": { "base_url": "https://api.groq.com/openai/v1", "model": "openai/gpt-oss-120b", "requests_per_minute": 6 }
+}

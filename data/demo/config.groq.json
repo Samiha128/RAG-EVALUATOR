@@ -1,0 +1,19 @@
+{
+  "name": "demo-sparse-groq",
+  "chunking": { "size": 500, "overlap": 50 },
+  "retrieval": { "mode": "sparse", "top_k": 4 },
+  "generation": {
+    "base_url": "https://api.groq.com/openai/v1",
+    "model": "openai/gpt-oss-20b",
+    "requests_per_minute": 8
+  },
+  "judge": {
+    "base_url": "https://api.groq.com/openai/v1",
+    "model": "openai/gpt-oss-120b",
+    "requests_per_minute": 6
+  },
+  "prices": {
+    "openai/gpt-oss-20b": { "input": 0.17, "output": 0.36 },
+    "openai/gpt-oss-120b": { "input": 0.33, "output": 0.71 }
+  }
+}

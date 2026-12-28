@@ -1,44 +1,49 @@
-# 01 - المشكل والـ Scope
+# Problem and scope
 
-## المشكل
-شي واحد كيبني RAG (chatbot كيجاوب من documents ديالو) وكيبدل فيه: chunk size، embedding model،
-retrieval strategy، LLM... وما عندوش طريقة يعرف واش التغيير حسّن ولا خسّر الجودة.
-كيبقى كيجرب بالعين: "كيبان لي مزيان".
+## The problem
 
-## الهدف
-أداة كتقيس جودة RAG بأرقام قابلة للمقارنة، باش نقدرو نقارنو strategy ب strategy
-ونعرفو بالضبط فين المشكل: retrieval ولا generation.
+Someone builds a RAG, a chatbot that answers from their own documents, and keeps changing it:
+chunk size, embedding model, retrieval strategy, LLM. They have no way to know whether a change
+made the answers better or worse, so they judge by eye: "it looks good to me".
 
-## شنو كنقيسو (metrics)
-| Metric | السؤال |
-|---|---|
-| faithfulness | واش الجواب مبني على الـ context (بلا hallucination)؟ |
-| answer relevancy | واش الجواب كيجاوب على السؤال؟ |
-| context precision | واش الـ chunks المهمة جاو الأولين؟ |
-| context recall | واش لقينا الـ chunks لي فيها الجواب؟ |
-| correctness | واش الجواب مطابق للجواب المتوقع؟ |
+## The goal
 
-## In scope (v1)
-- Projects: كل project عندو documents وtest sets.
-- رفع documents وبناء index لكل strategy.
-- Test set: أسئلة + أجوبة متوقعة (يدوي أو import JSON).
-- تشغيل evaluation وحفظ النتائج (scores, latency, cost, retrieval trace).
-- مقارنة بين runs.
-- CLI + Web UI فوق نفس الـ engine.
+A tool that measures the quality of a RAG with numbers that can be compared, and that shows
+where a problem comes from: the retrieval or the generation.
 
-## Out of scope (دابا)
-- Authentication / multi-user.
-- Strategies معقدة (graph, agentic) - من بعد الـ baseline.
-- Managed cloud search.
+## What is measured
 
-## Non-goals
-ماشي أداة كتبني RAG للإنتاج؛ هي كتقيّم RAGs.
+| Metric | Question |
+| --- | --- |
+| Faithfulness | Is everything in the answer supported by the retrieved text? |
+| Answer relevancy | Does the answer address the question? |
+| Context precision | Do the useful chunks come first? |
+| Context recall | Did the search find every passage it needed? |
+| Correctness | Does the answer match the expected one? |
 
-## معايير النجاح (v1)
-1. نشغل evaluation على test set ديال 10+ أسئلة بأمر واحد.
-2. نقارن strategy بسيطة ب strategy أخرى بأرقام.
-3. النتائج reproducible (config + versions محفوظين مع الـ run).
+Latency, tokens and cost are reported next to these scores.
 
-## أسئلة مفتوحة
-- شنو الـ domain ديال الـ documents؟
-- أي LLM provider (OpenAI / Ollama / ...)؟
+## In scope
+
+- `.txt` documents and a test set in JSON: questions, expected answers and the passages needed.
+- Two strategies: vector search (sparse, dense, hybrid) and Graph RAG.
+- One config for each run, saved in its report, so that a result can be reproduced.
+- Comparison between runs, down to the question.
+- A command line and a web interface on top of the same engine.
+- Providers and models chosen in the config, including free ones.
+
+## Out of scope
+
+- Accounts and multiple users.
+- Agentic strategies and managed cloud search.
+- Other document formats, such as PDF and Word.
+
+## Not a goal
+
+This is not a tool for building a RAG for production. It evaluates them.
+
+## Success criteria
+
+1. One command evaluates a test set of 10 questions or more.
+2. Two strategies can be compared with numbers.
+3. Results can be reproduced: the config is saved with every run.

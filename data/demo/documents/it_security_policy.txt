@@ -1,0 +1,27 @@
+Atlas Demo (fictional company) - IT security policy
+
+1. Passwords and login
+
+Passwords must have at least 14 characters and be stored in the company password manager. Sharing a password is forbidden, even with a colleague or with the support team.
+
+Two-factor authentication is mandatory for email, the VPN and the HR portal. After 5 failed login attempts, the account is locked for 30 minutes.
+
+2. Working outside the office
+
+Outside the office, every connection to internal tools must go through the VPN. Public Wi-Fi is allowed only when the VPN is active.
+
+Error code VPN-809 means that the certificate of the computer has expired. The user must open a ticket with the IT support team, which renews the certificate within 4 working hours.
+
+Error code VPN-691 means that the username or the password is wrong. The user must reset their password from the portal.
+
+3. Equipment
+
+If a work laptop or phone is lost or stolen, the employee must inform the security team within one hour, at any time of day or night. The team then erases the data on the device remotely.
+
+Installing software that is not in the internal catalogue is forbidden without approval from the security team.
+
+4. Data and suspicious messages
+
+Customer data must never be copied to a USB stick or to a personal cloud storage service. It is kept for 3 years after the end of the contract and then deleted.
+
+A suspicious message must be reported with the "Report" button in the mailbox. Do not click on its links, do not reply and do not forward it.

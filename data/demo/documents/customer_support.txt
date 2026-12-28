@@ -1,0 +1,25 @@
+Atlas Demo (fictional company) - Customer support procedures
+
+1. Opening hours and response times
+
+Customer support is open from Monday to Friday, from 8:30 a.m. to 6:30 p.m. Outside these hours, only critical incidents are handled, by the on-call team.
+
+A critical ticket (the service is completely down) gets a first response within 1 hour. A major ticket gets a first response within 4 working hours, and a minor ticket within 2 working days.
+
+2. Refunds
+
+A customer can ask for a refund of their subscription within 30 days of the purchase. After that, only a credit note can be offered.
+
+An agent can approve a refund of up to 2,000 dirhams alone. Above this amount, the support manager must approve it. The customer gets the money back within 7 working days on the original payment method.
+
+3. Escalation
+
+If a critical ticket is not solved after 2 hours, the agent escalates it to the technical lead. After 4 hours, the operations director is informed.
+
+An unhappy customer must never be transferred more than twice. The agent who opened the ticket stays responsible for it until it is closed.
+
+4. Plans
+
+The Essential plan includes 5 users and email support. The Pro plan includes 25 users, with email and phone support. The Enterprise plan includes unlimited users and a dedicated contact.
+
+A plan change takes effect on the first day of the following month. Cancelling a subscription requires 60 days' notice.

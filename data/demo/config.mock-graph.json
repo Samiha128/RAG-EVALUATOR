@@ -1,0 +1,9 @@
+{
+  "name": "demo-mock-graph",
+  "chunking": { "size": 500, "overlap": 50 },
+  "embedding": { "provider": "mock", "model": "mock" },
+  "extraction": { "provider": "mock", "model": "mock" },
+  "retrieval": { "mode": "graph", "top_k": 4, "entry_k": 2, "hops": 1 },
+  "generation": { "provider": "mock", "model": "mock" },
+  "judge": { "provider": "mock", "model": "mock" }
+}

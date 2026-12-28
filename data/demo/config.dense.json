@@ -1,0 +1,12 @@
+{
+  "name": "demo-dense",
+  "chunking": { "size": 500, "overlap": 50 },
+  "retrieval": { "mode": "dense", "top_k": 4 },
+  "generation": { "model": "gpt-6-luna" },
+  "judge": { "model": "gpt-6.1-terra" },
+  "prices": {
+    "text-embedding-3-small": { "input": 0.02 },
+    "gpt-6-luna": { "input": 0.10, "output": 0.50 },
+    "gpt-6.1-terra": { "input": 1.00, "output": 5.00 }
+  }
+}
